@@ -202,7 +202,7 @@ header.nav,#top,#apps,#model{background:#090a0d;color:#f7f8fc}header.nav{border-
       <p data-i18n="apps_p">Chaque produit ci-dessous tourne — ou est né — dans des opérations réelles. Pas de vaporware.</p>
     </div>
     <!-- Keep the complete catalogue visible: its height can exceed the viewport. -->
-    <aside id="vtSide"></aside><div style="min-width:0"><div id="vtBar"></div><p id="vtNote"></p><p role="status" id="vtCount"></p><dialog id="vtDialog"></dialog><div class="apps" id="appsGrid"><article class="app"><h3>FreshLink Pro</h3><div class="cat">ERP supply chain web &amp; mobile</div><p>Notre ERP pour les opérations de produits frais : commandes, contrôle qualité, tournées, traçabilité et portails self-service. FreshLink Mobile prolonge FreshLink Pro sur Android pour les équipes terrain, avec l&#39;accompagnement de Vita Tech pour l&#39;installation et l&#39;accès au compte.</p><a class="app-link" href="https://erp.vita-agro.com" rel="noopener">Découvrir FreshLink Pro →</a></article>
+    <aside id="vtSide"></aside><div style="min-width:0"><div id="vtBar"></div><p id="vtNote"></p><a id="avisLink" href="#avis"></a><p role="status" id="vtCount"></p><dialog id="vtDialog"></dialog><div class="apps" id="appsGrid"><article class="app"><h3>FreshLink Pro</h3><div class="cat">ERP supply chain web &amp; mobile</div><p>Notre ERP pour les opérations de produits frais : commandes, contrôle qualité, tournées, traçabilité et portails self-service. FreshLink Mobile prolonge FreshLink Pro sur Android pour les équipes terrain, avec l&#39;accompagnement de Vita Tech pour l&#39;installation et l&#39;accès au compte.</p><a class="app-link" href="https://erp.vita-agro.com" rel="noopener">Découvrir FreshLink Pro →</a></article>
 <article class="app"><h3>Dima Krib Lik</h3><div class="cat">ERP terrain : commande, achat, preparation, livraison</div><p>ERP terrain couvrant les commandes, les achats, la préparation, le chargement et la livraison. Chaque équipe suit ses étapes géolocalisées sur le terrain.</p></article>
 <article class="app"><h3>LOGI-LYNX GLOBAL</h3><div class="cat">Plateforme supply chain IA</div><p>Plateforme logistique propulsée par l&#39;IA pour le Maroc et l&#39;Afrique : audits OTD, marché du fret, suivi de flotte en direct et réseau de transporteurs — issue d&#39;opérations réelles.</p><a class="app-link" href="https://logi-ia-supply-xi.vercel.app" rel="noopener">Découvrir LOGI-LYNX GLOBAL →</a></article>
 <article class="app"><h3>SantéConnect</h3><div class="cat">Plateforme de coordination santé</div><p>Plateforme d&#39;ordonnances numériques reliant médecins, pharmacies et laboratoires en temps réel — notifications WhatsApp, vérification d&#39;assurance et paiements sécurisés, avec une nouvelle interface interactive de sélection de rôle.</p><a class="app-link" href="https://sante-connect-gamma.vercel.app" rel="noopener">Découvrir SantéConnect →</a></article>
@@ -223,6 +223,15 @@ header.nav,#top,#apps,#model{background:#090a0d;color:#f7f8fc}header.nav{border-
   </div>
 </section>
 
+<style>
+#avis{background:#101626;color:white;padding:52px 20px;scroll-margin-top:75px}#avis form{max-width:720px;margin:auto;display:grid;gap:16px;text-align:left}#avis h2{color:white;font:700 clamp(26px,4vw,38px) Arial;letter-spacing:-1px}#avis fieldset{border:0;padding:0}#avis legend,#avis label{font-weight:600}#avis select,#avis textarea{display:block;margin-top:8px;width:100%;background:#0b1020;color:white;border:1px solid #52607c;border-radius:10px;padding:13px;font:16px Arial}#avis p,#avis small{color:#c2ccde;line-height:1.55}#avis .scores{display:flex;gap:10px;margin:10px 0}#avis .scores label{cursor:pointer;padding:10px 0;flex:1;text-align:center;border:1px solid #52607c;border-radius:9px}#avis .scores label:has(:checked){background:#335de1}#avis button{font:600 16px Arial;padding:15px;border:none}#avis button:disabled{opacity:.7}#avisLink{display:inline-block;color:#a4bfff;font-weight:600;margin:8px 0 16px;text-decoration:underline}#avisResult{color:#a4f2cc}
+</style>
+<section id="avis"><form id="vtSurvey">
+<h2 id="avTitle"></h2><p id="avIntro"></p>
+<fieldset><legend id="avScore"></legend><div class="scores"><label><input type="radio" required name="score" value="1"> 1</label><label><input type="radio" required name="score" value="2"> 2</label><label><input type="radio" required name="score" value="3"> 3</label><label><input type="radio" required name="score" value="4"> 4</label><label><input type="radio" required name="score" value="5"> 5</label></div><small id="avScale"></small></fieldset>
+<label><span id="avGoal"></span><select required name="goal"><option value=""></option><option value="Logiciel"></option><option value="Tarifs"></option><option value="Demo"></option><option value="Integration"></option><option value="Support"></option><option value="Autre"></option></select></label>
+<label><span id="avNeed"></span><textarea required name="need" rows="4" minlength="3" maxlength="600"></textarea></label>
+<small id="avPrivacy"></small><button class="vt-action" type="submit" id="avSubmit"></button><div role="status" id="avisResult"></div></form></section>
 <section class="contact" id="contact">
   <div class="wrap">
     <span class="eyebrow" style="color:var(--cyan)" data-i18n="contact_eyebrow">Travaillons ensemble</span>
@@ -259,7 +268,7 @@ header.nav,#top,#apps,#model{background:#090a0d;color:#f7f8fc}header.nav{border-
   <div class="foot-legal"><b>VITA TECH</b> — <span data-i18n="foot_by">une marque de</span> <a href="https://vita-agro.com" style="color:var(--cyan)">Vita Agro Capital</a><br><span data-i18n="foot_city">Casablanca, Maroc</span></div>
   <div style="text-align:right">© 2026 Vita Tech<br><span style="opacity:.6" data-i18n="foot_tag">Solutions IT &amp; Innovation</span></div>
 </div></footer>
-<nav aria-label="Les sites Vita" style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:24px;font-size:14px"><a href="https://vita-agro.com/">Groupe Vita Agro Capital</a><a href="https://fresh.vita-agro.com/">Vita Fresh : approvisionnement professionnel</a><a href="https://shop.vita-agro.com/">Commander des fruits et légumes</a><a href="https://tech.vita-agro.com/">Vita Tech : logiciels et ERP</a></nav>
+
 
 <script>
 const T={
@@ -368,7 +377,7 @@ function applyI18n(){
  setTitle('heroTitle',t.hero_title);setTitle('contactTitle',t.contact_title);
  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===S.lang));
  document.getElementById('modelGrid').innerHTML=[1,2,3].map(i=>`<div class="mcard"><div class="mk">${esc(t['m'+i+'k'])}</div><h3>${esc(t['m'+i+'h'])}</h3><p>${esc(t['m'+i+'p'])}</p></div>`).join('');
- renderApps();renderContact();
+ renderApps();renderContact();surveyLabels();
 }
 function setTitle(id,str){const el=document.getElementById(id);const p=str.split('|');el.innerHTML=p.length===3?`${esc(p[0])}<br><em>${esc(p[1])}</em> ${esc(p[2])}`:p.map(esc).join('<br>');}
 function renderApps(){
@@ -424,10 +433,10 @@ const regions={MAD:'MA EH',EUR:'FR ES PT IT BE DE NL LU AT IE GR CY MT FI SK SI 
 const zones={Casablanca:'MA',El_Aaiun:'MA',Paris:'FR',London:'GB',Brussels:'BE',Madrid:'ES',Lisbon:'PT',Berlin:'DE',Rome:'IT',Zurich:'CH',Amsterdam:'NL',Dubai:'AE',Riyadh:'SA',Kuwait:'KW',Qatar:'QA',Muscat:'OM',Bahrain:'BH',Algiers:'DZ',Tunis:'TN',Cairo:'EG',Dakar:'SN',Abidjan:'CI',Douala:'CM',Istanbul:'TR',Toronto:'CA',Montreal:'CA',Vancouver:'CA',Edmonton:'CA',New_York:'US',Chicago:'US',Denver:'US',Los_Angeles:'US',Tokyo:'JP',Shanghai:'CN',Calcutta:'IN',Kolkata:'IN',Sydney:'AU',Melbourne:'AU',Johannesburg:'ZA'};
 let country='',geoState='idle';
 async function locate(){
-if(geoState!=='idle'||pref!=='auto')return;
+if(geoState!=='idle')return;
 geoState='pending';
-try{const result=await fetch('https://api.country.is/',{referrerPolicy:'no-referrer',credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(4000)});const d=await result.json();if(/^[A-Z]{2}$/.test(d.country))country=d.country}catch{}
-geoState=country?'ok':'fallback';window.updateFx?.()
+try{const result=await fetch('https://api.country.is/',{referrerPolicy:'strict-origin',credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(4000)});const d=await result.json();if(/^[A-Z]{2}$/.test(d.country))country=d.country}catch{}
+geoState=country?'ok':'fallback';window.updateFx?.();countVisit()
 }
 function localCurrency(){
 let region=country||zones[Intl.DateTimeFormat().resolvedOptions().timeZone.split('/').pop()]||new Intl.Locale(navigator.language).region;
@@ -453,7 +462,7 @@ for(let k of [...new Set(['MAD','EUR','USD','GBP','CAD','AED','SAR',...Object.ke
 picker.value=pref;el('vtBar').prepend(picker);
 function showPrices(){
 picker.options[0].text=tr('Auto · ','Auto · ')+(country?country+' · ':'')+localCurrency();
-el('vtNote').innerHTML=note+' '+(pref==='auto'?(country?tr('Pays estimé par IP via Country.is','IP country via Country.is')+' ('+country+'). ':geoState==='fallback'?tr('Pays IP indisponible, devise du navigateur. ','IP unavailable, using browser region. '):tr('Détection du pays par IP via Country.is… ','Checking IP country via Country.is… ')):'')+tr('Taux du ','Rates dated ')+fxDate+' · <a style="color:#99beff" href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">ExchangeRate-API ↗</a>';
+el('vtNote').innerHTML=note+' '+tr('Visites comptées par pays estimé via Country.is.','Visits counted by estimated country via Country.is.')+' '+(pref==='auto'?(country?tr('Pays estimé par IP via Country.is','IP country via Country.is')+' ('+country+'). ':geoState==='fallback'?tr('Pays IP indisponible, devise du navigateur. ','IP unavailable, using browser region. '):tr('Détection du pays par IP via Country.is… ','Checking IP country via Country.is… ')):'')+tr('Taux du ','Rates dated ')+fxDate+' · <a style="color:#99beff" href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">ExchangeRate-API ↗</a>';
 rows.forEach(({n,name,id,ref,price,desc})=>{
 n.querySelector('.vt-price')?.remove();
 const label=id?tr('Licence unique','One-time license'):tr('Vita Tech · À partir de','Vita Tech · From');
@@ -477,11 +486,37 @@ el('vtCount').textContent=list.length?list.length+' / '+rows.length+' '+tr('logi
 grid.replaceChildren(...list.map(r=>r.n))}
 el('vtBar').oninput=refresh;refresh()
 }
+const survey=document.getElementById('vtSurvey'),resultMsg=document.getElementById('avisResult'),submitReview=document.getElementById('avSubmit');
+const loc=(a,b)=>S.lang==='fr'?a:b;
+function surveyLabels(){
+const labels={avisLink:['Donner mon avis ↓','Give feedback ↓'],avTitle:['Avez-vous trouvé ce que vous cherchiez ?','Did you find what you needed?'],avIntro:['Votre avis nous aide à améliorer le catalogue Vita Tech.','Your feedback helps us improve the Vita Tech catalog.'],avScore:['Quel est votre niveau de satisfaction ?','How satisfied are you with your visit?'],avScale:['1 = Très insatisfait · 5 = Très satisfait','1 = Very dissatisfied · 5 = Very satisfied'],avGoal:['Quel était le but de votre visite ?','What brought you here?'],avNeed:['Que recherchez-vous exactement ?','What exactly are you looking for?'],avPrivacy:['Évitez toute donnée personnelle ou confidentielle. Vita Tech conserve la date, le pays estimé et vos réponses. Les visites sont comptées par pays via Country.is, sans adresse IP dans nos rapports.','Please omit personal or confidential data. Vita Tech saves the date, estimated country and answers. Visits are counted by country via Country.is, without IP addresses in our reports.'],avSubmit:['Envoyer mon avis','Submit feedback']};
+for(const [id,v] of Object.entries(labels))document.getElementById(id).textContent=loc(...v);
+[...survey.elements.goal.options].forEach((o,i)=>o.textContent=loc(['Choisir un objectif','Trouver un logiciel','Obtenir un prix ou un devis','Voir une démonstration','Intégrer ou personnaliser un outil','Obtenir de l’aide','Autre'][i],['Choose a goal','Find software','Get a price or quote','See a demo','Integrate or customize software','Get support','Other'][i]));
+survey.elements.need.placeholder=loc('Ex. Je veux suivre les livraisons de 12 véhicules et recevoir une alerte en cas de retard.','E.g. I need to track 12 delivery vehicles and receive delay alerts.');
+}
+async function collect(data){
+const res=await fetch('/vt-feedback.php',{method:'POST',headers:{'Content-Type':'application/json','X-Vita':'survey'},credentials:'omit',referrerPolicy:'strict-origin',signal:AbortSignal.timeout(10000),body:JSON.stringify({...data,country:country||'ZZ'})});
+if(!res.ok||!(await res.json()).ok)throw Error('feedback')
+}
+async function countVisit(){
+const key='vt-visit-'+new Date().toISOString().slice(0,10);
+try{if(sessionStorage.getItem(key))return}catch{}
+try{await collect({kind:'visit'});sessionStorage.setItem(key,'1')}catch{}
+}
+survey.onsubmit=async e=>{
+e.preventDefault();if(submitReview.disabled)return;
+const v=new FormData(survey),need=v.get('need').trim();
+if(need.length<3){resultMsg.textContent=loc('Précisez votre besoin.','Please describe your needs.');return}
+submitReview.disabled=true;resultMsg.textContent=loc('Envoi…','Sending…');
+try{await collect({kind:'survey',goal:v.get('goal'),score:Number(v.get('score')),need});survey.reset();submitReview.hidden=true;submitReview.style.display='none';resultMsg.textContent=loc('Merci, votre avis a bien été enregistré.','Thank you, your feedback has been saved.')}
+catch{submitReview.disabled=false;resultMsg.textContent=loc('Envoi impossible. Réessayez ou écrivez à vitatech@vita-agro.com.','Please retry or email vitatech@vita-agro.com.')}
+};
 applyI18n();locate();
-fetch('https://open.er-api.com/v6/latest/USD',{credentials:'omit',referrerPolicy:'no-referrer'}).then(r=>r.json()).then(d=>{let day=new Date(d.time_last_update_unix*1000).toISOString().slice(0,10);if(day>fxDate&&d.base_code==='USD'&&d.rates.USD===1&&Object.keys(fx).every(k=>Number.isFinite(d.rates[k])&&d.rates[k]>0)){fx=d.rates;fxDate=day;window.updateFx()}}).catch(()=>{});
+fetch('https://open.er-api.com/v6/latest/USD',{credentials:'omit',referrerPolicy:'strict-origin'}).then(r=>r.json()).then(d=>{let day=new Date(d.time_last_update_unix*1000).toISOString().slice(0,10);if(day>fxDate&&d.base_code==='USD'&&d.rates.USD===1&&Object.keys(fx).every(k=>Number.isFinite(d.rates[k])&&d.rates[k]>0)){fx=d.rates;fxDate=day;window.updateFx()}}).catch(()=>{});
 </script>
 </body>
 </html>
+
 
 
 
